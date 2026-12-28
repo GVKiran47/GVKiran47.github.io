@@ -170,23 +170,39 @@
                 <span></span><span></span><span></span>
               </div>
               <div class="vis-code">
-                <div class="vis-line"><span class="k">FROM</span> eclipse-temurin:17-jre</div>
-                <div class="vis-line"><span class="k">SERVICE</span> task-api :8080</div>
-                <div class="vis-line"><span class="k">DEPENDS</span> mysql:8.0</div>
-                <div class="vis-badge">Docker Compose Ready</div>
+                <div class="vis-line"><span class="k">AUTH</span> JWT &bull; RBAC (ADMIN/USER)</div>
+                <div class="vis-line"><span class="k">DB</span> PostgreSQL &bull; Flyway V1–V5</div>
+                <div class="vis-line"><span class="k">QUERY</span> JPA Spec &bull; Pageable</div>
+                <a
+                  href="https://mini-jira-ui.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="vis-badge"
+                  style="color: #ffffff; text-decoration: none;"
+                >Live Demo &rarr;</a>
               </div>
             </div>
 
             <div class="project-box">
               <div class="project-box-head">
-                <h3>Dockerized Task Manager</h3>
-                <span class="project-date">May – Jun 2025</span>
+                <h3>MiniJira</h3>
+                <span class="project-date">Dec 2026</span>
               </div>
               <p>
-                RESTful task, project, and user management API built with layered Controller–Service–Repository
-                architecture and containerized alongside MySQL using multi-stage Dockerfiles and Docker Compose.
+                Full-stack issue tracker built with Spring Boot (Java 21), React (TypeScript), Tailwind CSS, and
+                Supabase PostgreSQL, deployed on Vercel &amp; Render. Implements stateless JWT/RBAC via Spring Security,
+                Flyway migrations (V1–V5), JPA Specification filtering, SQL GROUP BY metrics via TanStack Query, and
+                multi-stage Docker packaging.
               </p>
-              <p class="tech-line">Java &bull; Spring Boot &bull; Hibernate JPA &bull; MySQL &bull; Docker</p>
+              <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;">
+                <p class="tech-line">Java 21 &bull; Spring Boot &bull; Security &bull; PostgreSQL &bull; Docker &bull; React</p>
+                <a
+                  href="https://mini-jira-ui.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style="font-size: 12.5px; font-weight: 700; color: #4f46e5; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap;"
+                >Live Demo &rarr;</a>
+              </div>
             </div>
           </article>
 
